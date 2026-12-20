@@ -14,8 +14,8 @@
 }
 
 @font-face {
-  font-family: "HollywoodHills";
-  src: url("./assets/fonts/HollywoodHills.ttf") format("truetype");
+  font-family: "Morrison";
+  src: url("./assets/fonts/Morrison-Regular.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
 }
@@ -40,7 +40,7 @@ h1 {
 }
 
 h1, h2 {
-  font-family: "HollywoodHills", sans-serif;
+  font-family: "Morrison", sans-serif;
 }
 
 button {
