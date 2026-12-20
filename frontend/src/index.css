@@ -14,8 +14,8 @@
 }
 
 @font-face {
-  font-family: "Zingende";
-  src: url("./assets/fonts/Zingende-Bold.otf") format("opentype");
+  font-family: "Morrison";
+  src: url("./assets/fonts/Morrison-Regular.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
 }
@@ -40,7 +40,7 @@ h1 {
 }
 
 h1, h2 {
-  font-family: "Zingende", sans-serif;
+  font-family: "Morrison", sans-serif;
 }
 
 button {
